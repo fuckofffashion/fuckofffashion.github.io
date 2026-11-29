@@ -4642,5 +4642,18 @@
   "lat": 50.9011203,
   "lon": 4.3423147,
   "land": "BE"
+ },
+ "DE|lobau|klinik": {
+  "lat": 51.0950455,
+  "lon": 14.6732898,
+  "land": "DE"
+ },
+ "DE|hamburg st.pauli|indra musik club": {
+  "nicht_gefunden": "2026-11-29"
+ },
+ "DE|monchengladbach west|sparkassenpark": {
+  "lat": 51.178259,
+  "lon": 6.3896324,
+  "land": "DE"
  }
 }
