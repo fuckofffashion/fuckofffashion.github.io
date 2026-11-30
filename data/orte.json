@@ -4655,5 +4655,36 @@
   "lat": 51.178259,
   "lon": 6.3896324,
   "land": "DE"
+ },
+ "DE|tubingen|munzgasse 13": {
+  "lat": 48.5199855,
+  "lon": 9.0553059,
+  "land": "DE"
+ },
+ "DE|nurnberg|muz club": {
+  "nicht_gefunden": "2026-11-30"
+ },
+ "DE|dortmund|speicher100": {
+  "lat": 51.5307696,
+  "lon": 7.4463023,
+  "land": "DE"
+ },
+ "DE|bayreuth|schokofabrik": {
+  "lat": 49.9580445,
+  "lon": 11.5958963,
+  "land": "DE"
+ },
+ "DE|berlin|volksbuhne": {
+  "lat": 52.527024,
+  "lon": 13.4119171,
+  "land": "DE"
+ },
+ "DE|trier|europahalle": {
+  "lat": 49.7515248,
+  "lon": 6.6363913,
+  "land": "DE"
+ },
+ "DE|kassel|schauspiel": {
+  "nicht_gefunden": "2026-11-30"
  }
 }
