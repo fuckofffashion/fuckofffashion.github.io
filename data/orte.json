@@ -4686,5 +4686,64 @@
  },
  "DE|kassel|schauspiel": {
   "nicht_gefunden": "2026-11-30"
+ },
+ "radar|fcb913a0-86c1-4df9-9a9a-7e29180b6d49": {
+  "lat": null,
+  "lon": null,
+  "plz": null,
+  "stadt": "Berlin",
+  "land": "DE",
+  "laden": "Bernauer Straße/Ackerstraße",
+  "geholt": "2026-12-01"
+ },
+ "DE|chemnitz|subbotnik": {
+  "lat": 50.8201135,
+  "lon": 12.9314521,
+  "land": "DE"
+ },
+ "DE|emden|grusy": {
+  "lat": 53.3706207,
+  "lon": 7.2063292,
+  "land": "DE"
+ },
+ "DE|kassel|sanderhaus": {
+  "nicht_gefunden": "2026-12-01"
+ },
+ "DE|dusseldorf|nilsson": {
+  "nicht_gefunden": "2026-12-01"
+ },
+ "DE|mannheim|juz piranha": {
+  "nicht_gefunden": "2026-12-01"
+ },
+ "DE|ettenheim altdorf|rockcafe": {
+  "lat": 48.269405,
+  "lon": 7.8079428,
+  "land": "DE"
+ },
+ "DE|eisenach|schlachthof": {
+  "lat": 50.9788003,
+  "lon": 10.3421316,
+  "land": "DE"
+ },
+ "DE|marbach|planet x jugend kultur haus": {
+  "nicht_gefunden": "2026-12-01"
+ },
+ "DE|erfurt|ajz erfurt": {
+  "lat": 51.0008106,
+  "lon": 11.0275666,
+  "land": "DE"
+ },
+ "DE|berlin|bernauer strasse/ackerstrasse": {
+  "lat": 52.5351919,
+  "lon": 13.390533,
+  "land": "DE"
+ },
+ "NL|dortrecht|bibelot": {
+  "nicht_gefunden": "2026-12-01"
+ },
+ "DE|munchen|roody tanzcafe": {
+  "lat": 48.1113156,
+  "lon": 11.5707629,
+  "land": "DE"
  }
 }
