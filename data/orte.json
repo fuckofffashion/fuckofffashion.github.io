@@ -4745,5 +4745,65 @@
   "lat": 48.1113156,
   "lon": 11.5707629,
   "land": "DE"
+ },
+ "radar|08e96b41-348a-4c68-b1e3-04f47a8631a2": {
+  "lat": 52.512848060021,
+  "lon": 13.464188934799,
+  "plz": "10247",
+  "stadt": "Berlin",
+  "land": "DE",
+  "laden": "ZGK"
+ },
+ "radar|7a8b1fbf-b871-41ed-b4e6-6668c41846e1": {
+  "lat": 52.5008341,
+  "lon": 13.4414625,
+  "plz": null,
+  "stadt": "Berlin",
+  "land": "DE",
+  "laden": " Schlesisches Tor, Kreuzberg  Berlin Deutschland"
+ },
+ "DE|hannover|nordstadtbraut": {
+  "nicht_gefunden": "2026-12-03"
+ },
+ "DE|ankum|kulturetage": {
+  "nicht_gefunden": "2026-12-03"
+ },
+ "|it pescara|scumm": {
+  "nicht_gefunden": "2026-12-03"
+ },
+ "|it roma|wishlist": {
+  "nicht_gefunden": "2026-12-03"
+ },
+ "|it siena|sonar": {
+  "nicht_gefunden": "2026-12-03"
+ },
+ "|it bologna|locomotiv": {
+  "nicht_gefunden": "2026-12-03"
+ },
+ "|it treviso|maximum festival": {
+  "nicht_gefunden": "2026-12-03"
+ },
+ "|it torino|blah blah": {
+  "nicht_gefunden": "2026-12-03"
+ },
+ "|f reignier|le poulpe": {
+  "nicht_gefunden": "2026-12-03"
+ },
+ "DE|ravensburg|slainte irish pub": {
+  "lat": 47.7809941,
+  "lon": 9.614477,
+  "land": "DE"
+ },
+ "DE|koln ehrenfeld|e.d.p. em drugge pitter": {
+  "nicht_gefunden": "2026-12-03"
+ },
+ "|nl amsterdam|beatclub": {
+  "nicht_gefunden": "2026-12-03"
+ },
+ "BE|ostmalle|– klub k": {
+  "nicht_gefunden": "2026-12-03"
+ },
+ "|dublin, irland|– 3arena": {
+  "nicht_gefunden": "2026-12-03"
  }
 }
