@@ -4820,5 +4820,50 @@
   "lat": 50.3618702,
   "lon": 7.5966817,
   "land": "DE"
+ },
+ "DE|jena|kulturschlachthof": {
+  "lat": 50.9385637,
+  "lon": 11.5968305,
+  "land": "DE"
+ },
+ "DE|bochum|oval office bar": {
+  "lat": 51.4726438,
+  "lon": 7.217168,
+  "land": "DE"
+ },
+ "DE|hunxe|jux ev. jugendhaus": {
+  "nicht_gefunden": "2026-12-05"
+ },
+ "DE|klaffenbach|wasserschloss": {
+  "lat": 50.7691293,
+  "lon": 12.889187,
+  "land": "DE"
+ },
+ "DE|prolsdorf|sportlerheim prolsdorf": {
+  "nicht_gefunden": "2026-12-05"
+ },
+ "DE|hannover|be chez heinz": {
+  "nicht_gefunden": "2026-12-05"
+ },
+ "DE|koblenz|festung ehrenbreitstein": {
+  "lat": 50.3647108,
+  "lon": 7.6153511,
+  "land": "DE"
+ },
+ "DE|koln|yard club": {
+  "nicht_gefunden": "2026-12-05"
+ },
+ "DE|oberscheidweiler|resacker gelande": {
+  "nicht_gefunden": "2026-12-05"
+ },
+ "BE|brussel|– ancienne belgique": {
+  "lat": 50.8470454,
+  "lon": 4.3492674,
+  "land": "BE"
+ },
+ "DE|merkers|waldstadion merkers": {
+  "lat": 50.8159251,
+  "lon": 10.1095169,
+  "land": "DE"
  }
 }
