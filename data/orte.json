@@ -1365,7 +1365,7 @@
   "stadt": "Berlin",
   "land": "DE",
   "laden": "Trixxxter",
-  "geholt": "2026-11-04"
+  "geholt": "2026-12-06"
  },
  "radar|8b8b63b2-64e5-4831-a91d-7f77bb510890": {
   "lat": 52.5131015,
@@ -4864,6 +4864,21 @@
  "DE|merkers|waldstadion merkers": {
   "lat": 50.8159251,
   "lon": 10.1095169,
+  "land": "DE"
+ },
+ "DE|warstein|alter bahnhof sichtigvor": {
+  "lat": 51.4809019,
+  "lon": 8.2556006,
+  "land": "DE"
+ },
+ "DE|rosenheim|lokschuppen": {
+  "lat": 47.8526613,
+  "lon": 12.128248,
+  "land": "DE"
+ },
+ "DE|braunschweig|lokpark": {
+  "lat": 52.2440854,
+  "lon": 10.5459629,
   "land": "DE"
  }
 }
