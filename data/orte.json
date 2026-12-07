@@ -4132,7 +4132,7 @@
   "land": "BE"
  },
  "DE|neukieritzsch, ortsteil deutzen.|kulturpark deutzen": {
-  "nicht_gefunden": "2026-11-07"
+  "nicht_gefunden": "2026-12-07"
  },
  "|dortmund|westpark": {
   "lat": 51.5116033,
@@ -4879,6 +4879,46 @@
  "DE|braunschweig|lokpark": {
   "lat": 52.2440854,
   "lon": 10.5459629,
+  "land": "DE"
+ },
+ "DE|bochum|bastion": {
+  "lat": 51.4874606,
+  "lon": 7.2429246,
+  "land": "DE"
+ },
+ "DE|koln|stadthalle": {
+  "lat": 50.9598756,
+  "lon": 7.0050228,
+  "land": "DE"
+ },
+ "|dublin (ie)|grand social ballroom,": {
+  "nicht_gefunden": "2026-12-07"
+ },
+ "|madrid (esp)|sala copernico,": {
+  "nicht_gefunden": "2026-12-07"
+ },
+ "|vila real (esp)|mediterrani skate fest,": {
+  "nicht_gefunden": "2026-12-07"
+ },
+ "|barcelona (esp)|sala upload,": {
+  "nicht_gefunden": "2026-12-07"
+ },
+ "NL|utrecht|de helling,": {
+  "lat": 52.251002,
+  "lon": 5.3112064,
+  "land": "NL"
+ },
+ "|51 61 wrocław (breslau)|hala stulecia (jahrhunderthalle)": {
+  "nicht_gefunden": "2026-12-07"
+ },
+ "DE|burgebrach|monchsambach": {
+  "lat": 49.8179438,
+  "lon": 10.6779549,
+  "land": "DE"
+ },
+ "DE|berlin|parkbuhne wuhlheide": {
+  "lat": 52.462341,
+  "lon": 13.5454004,
   "land": "DE"
  }
 }
