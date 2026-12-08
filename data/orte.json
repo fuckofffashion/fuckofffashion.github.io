@@ -4920,5 +4920,32 @@
   "lat": 52.462341,
   "lon": 13.5454004,
   "land": "DE"
+ },
+ "DE|remscheid|kraftstation remscheid": {
+  "lat": 51.1769677,
+  "lon": 7.1866515,
+  "land": "DE"
+ },
+ "DE|leipzig|westbahnhof": {
+  "lat": 51.3240924,
+  "lon": 12.321428,
+  "land": "DE"
+ },
+ "DE|zwickau|barrikade": {
+  "lat": 50.7038647,
+  "lon": 12.4664708,
+  "land": "DE"
+ },
+ "NL|tilburg|roadburn,": {
+  "nicht_gefunden": "2026-12-08"
+ },
+ "DE|burgebrach|monchsambach hardcore e.v.": {
+  "nicht_gefunden": "2026-12-08"
+ },
+ "DE|leipzig|parkbuhne im clara zetkin park": {
+  "nicht_gefunden": "2026-12-08"
+ },
+ "DE|hamburg|gott sei punk": {
+  "nicht_gefunden": "2026-12-08"
  }
 }
