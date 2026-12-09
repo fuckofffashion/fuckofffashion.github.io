@@ -2737,7 +2737,7 @@
   "land": "DE"
  },
  "DE|leipzig|zoro": {
-  "nicht_gefunden": "2026-11-04"
+  "nicht_gefunden": "2026-12-09"
  },
  "DE|berlin prenzlauer berg|velodrom": {
   "lat": 52.5307438,
@@ -4947,5 +4947,18 @@
  },
  "DE|hamburg|gott sei punk": {
   "nicht_gefunden": "2026-12-08"
+ },
+ "radar|d1050233-1438-4187-b440-9c0d07d9a135": {
+  "lat": 52.5166826,
+  "lon": 13.4641691,
+  "plz": "10247",
+  "stadt": "Berlin",
+  "land": "DE",
+  "laden": " Rigaer Str. 78  Berlin Deutschland"
+ },
+ "DE|hamburg|komet": {
+  "lat": 53.5475588,
+  "lon": 9.9620406,
+  "land": "DE"
  }
 }
