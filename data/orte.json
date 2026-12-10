@@ -4960,5 +4960,18 @@
   "lat": 53.5475588,
   "lon": 9.9620406,
   "land": "DE"
+ },
+ "radar|b64778f7-d25c-472e-86ae-29413bc01b3a": {
+  "lat": 52.3716913,
+  "lon": 4.8892221,
+  "plz": "1012 VT",
+  "stadt": "Amsterdam",
+  "land": "NL",
+  "laden": "Vrankrijk"
+ },
+ "NL|amsterdam|– ziggo dome": {
+  "lat": 52.3137527,
+  "lon": 4.937709,
+  "land": "NL"
  }
 }
