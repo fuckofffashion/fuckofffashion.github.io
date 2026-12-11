@@ -4973,5 +4973,16 @@
   "lat": 52.3137527,
   "lon": 4.937709,
   "land": "NL"
+ },
+ "DE|halle (saale)|blendwerk halle": {
+  "nicht_gefunden": "2026-12-11"
+ },
+ "DE|greifswald|bunker": {
+  "nicht_gefunden": "2026-12-11"
+ },
+ "DE|hannover|gilde parkbuhne": {
+  "lat": 52.3562179,
+  "lon": 9.7301563,
+  "land": "DE"
  }
 }
