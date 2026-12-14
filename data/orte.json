@@ -4992,5 +4992,23 @@
  },
  "DE|hildburghausen|molle": {
   "nicht_gefunden": "2026-12-13"
+ },
+ "DE|celle|cd kaserne": {
+  "lat": 52.6140455,
+  "lon": 10.081624,
+  "land": "DE"
+ },
+ "|leipz 04178|leipzig m.v.b.": {
+  "nicht_gefunden": "2026-12-14"
+ },
+ "DE|leipzig|parkbuhne": {
+  "lat": 51.3292625,
+  "lon": 12.3611144,
+  "land": "DE"
+ },
+ "DE|berlin spandau|freilichtbuhne an der zitadelle spandau": {
+  "lat": 52.5392251,
+  "lon": 13.212978,
+  "land": "DE"
  }
 }
