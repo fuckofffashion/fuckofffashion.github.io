@@ -1425,7 +1425,7 @@
   "stadt": "Berlin",
   "land": "DE",
   "laden": "TRXXXTER",
-  "geholt": "2026-11-04"
+  "geholt": "2026-12-16"
  },
  "radar|71c6ddb0-dca5-4a9b-9963-9b2a8b9219cc": {
   "lat": null,
@@ -1936,7 +1936,7 @@
   "nicht_gefunden": "2026-11-04"
  },
  "DE|berlin|trxxxter": {
-  "nicht_gefunden": "2026-11-04"
+  "nicht_gefunden": "2026-12-16"
  },
  "DE|berlin|abstand": {
   "lat": 52.5166542,
@@ -5009,6 +5009,29 @@
  "DE|berlin spandau|freilichtbuhne an der zitadelle spandau": {
   "lat": 52.5392251,
   "lon": 13.212978,
+  "land": "DE"
+ },
+ "radar|027f3260-38e7-4307-8f88-dfb4511c2cb7": {
+  "lat": null,
+  "lon": null,
+  "plz": "10999",
+  "stadt": "Berlin",
+  "land": "DE",
+  "laden": "West Germany",
+  "geholt": "2026-12-16"
+ },
+ "radar|036adc02-5a25-46b2-8a3e-3cb2ca6dae4b": {
+  "lat": null,
+  "lon": null,
+  "plz": null,
+  "stadt": "",
+  "land": "DE",
+  "laden": " Zeppelinstraße Potsdam West   Deutschland",
+  "geholt": "2026-12-16"
+ },
+ "DE|berlin|west germany": {
+  "lat": 52.4994522,
+  "lon": 13.4197674,
   "land": "DE"
  }
 }
