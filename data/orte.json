@@ -4384,22 +4384,22 @@
   "land": "DE"
  },
  "|warschau, pol|– progresja": {
-  "nicht_gefunden": "2026-11-19"
+  "nicht_gefunden": "2026-12-19"
  },
  "|mailand, ita|– alcatraz": {
-  "nicht_gefunden": "2026-11-19"
+  "nicht_gefunden": "2026-12-19"
  },
  "|paris, fra|– elysee montmartre": {
-  "nicht_gefunden": "2026-11-19"
+  "nicht_gefunden": "2026-12-19"
  },
  "|barcelona, ​​spa|– sala apolo": {
-  "nicht_gefunden": "2026-11-19"
+  "nicht_gefunden": "2026-12-19"
  },
  "|madrid, spa|– wagen": {
-  "nicht_gefunden": "2026-11-19"
+  "nicht_gefunden": "2026-12-19"
  },
  "|lissabon, por|– lav – lisboa ao vivo": {
-  "nicht_gefunden": "2026-11-19"
+  "nicht_gefunden": "2026-12-19"
  },
  "radar|17c65190-bf7d-409c-a221-83ca0d398057": {
   "lat": null,
@@ -5033,5 +5033,8 @@
   "lat": 52.4994522,
   "lon": 13.4197674,
   "land": "DE"
+ },
+ "DE|bochum|theater unter den schienen der gluckaufbahn": {
+  "nicht_gefunden": "2026-12-19"
  }
 }
