@@ -4427,16 +4427,16 @@
   "nicht_gefunden": "2026-11-20"
  },
  "|uk glasgow|o2 academy": {
-  "nicht_gefunden": "2026-11-20"
+  "nicht_gefunden": "2026-12-20"
  },
  "|uk birmingham|o2 academy": {
-  "nicht_gefunden": "2026-11-20"
+  "nicht_gefunden": "2026-12-20"
  },
  "|uk manchester|o2 victoria warehouse": {
-  "nicht_gefunden": "2026-11-20"
+  "nicht_gefunden": "2026-12-20"
  },
  "|uk london|o2 academy brixton": {
-  "nicht_gefunden": "2026-11-20"
+  "nicht_gefunden": "2026-12-20"
  },
  "|be antwerp|fort merksem": {
   "lat": 51.263605,
@@ -4444,10 +4444,10 @@
   "land": "BE"
  },
  "|fr paris|bataclan": {
-  "nicht_gefunden": "2026-11-20"
+  "nicht_gefunden": "2026-12-20"
  },
  "|zurich|ag hallenstadion": {
-  "nicht_gefunden": "2026-11-20"
+  "nicht_gefunden": "2026-12-20"
  },
  "DE|berlin|la casa": {
   "lat": 52.5422403,
@@ -5036,5 +5036,29 @@
  },
  "DE|bochum|theater unter den schienen der gluckaufbahn": {
   "nicht_gefunden": "2026-12-19"
+ },
+ "DE|dusseldorf|brauart britische biere": {
+  "nicht_gefunden": "2026-12-20"
+ },
+ "DE|scheessel|eichenring": {
+  "lat": 53.1592117,
+  "lon": 9.5223734,
+  "land": "DE"
+ },
+ "DE|duisburg|landschaftspark duisburg nord": {
+  "lat": 51.4796298,
+  "lon": 6.7806686,
+  "land": "DE"
+ },
+ "DE|bad laasphe|schutzenplatz": {
+  "lat": 50.9254819,
+  "lon": 8.4249195,
+  "land": "DE"
+ },
+ "DE|neuhausen ob eck|take off park": {
+  "nicht_gefunden": "2026-12-20"
+ },
+ "DE|munchen|tollwood musik arena": {
+  "nicht_gefunden": "2026-12-20"
  }
 }
