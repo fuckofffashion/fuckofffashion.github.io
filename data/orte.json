@@ -4484,13 +4484,13 @@
   "land": "DE"
  },
  "DE|magdeburg|stern bard": {
-  "nicht_gefunden": "2026-11-23"
+  "nicht_gefunden": "2026-12-23"
  },
  "|es barcelona|poble espanyol": {
-  "nicht_gefunden": "2026-11-23"
+  "nicht_gefunden": "2026-12-23"
  },
  "DE|visbek|benediktschule": {
-  "nicht_gefunden": "2026-11-23"
+  "nicht_gefunden": "2026-12-23"
  },
  "DE|stuttgart|juha west": {
   "nicht_gefunden": "2026-11-24"
@@ -5060,5 +5060,8 @@
  },
  "DE|munchen|tollwood musik arena": {
   "nicht_gefunden": "2026-12-20"
+ },
+ "DE|leipzig|mvb": {
+  "nicht_gefunden": "2026-12-23"
  }
 }
