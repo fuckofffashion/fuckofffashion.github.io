@@ -4581,7 +4581,7 @@
   "land": "DE"
  },
  "DE|burglengenfeld|juz": {
-  "nicht_gefunden": "2026-11-26"
+  "nicht_gefunden": "2026-12-26"
  },
  "NL|tilburg|hall of fame": {
   "lat": 51.5609452,
@@ -5063,5 +5063,11 @@
  },
  "DE|leipzig|mvb": {
   "nicht_gefunden": "2026-12-23"
+ },
+ "|cluj (ro)|la tevi pub": {
+  "nicht_gefunden": "2026-12-26"
+ },
+ "NL|ysselsteyn (lb) – the|(follow the signs near the festival)": {
+  "nicht_gefunden": "2026-12-26"
  }
 }
